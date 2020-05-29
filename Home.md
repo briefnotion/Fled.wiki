@@ -28,6 +28,28 @@ The F in FLED stands of Failed, as in I failed to receive backing for this proje
 ## Setup
 Descriptions available in source code.  It's a mess but its accurate.  Message me if you can't figure it out.
 
+## Event Animation
+This is a quick and dirty explanation of an event animation.
+
+`  teEvent[intPos].set(tmeCurrentTime, intTm, intDur, intSp, AnEvSweep, AnPiFadeDith, CRGB(0, 0, 0), CRGB(255, 255, 255), CRGB(0, 0, 0), CRGB(255, 64, 64), s0As, 7, false, false);`
+
+* intPos - refers to which LED strip this animation will run on.  
+* tmeCurrentTime - Current time passed from the main loop.  Do not change.
+* intTm - Interupt Time, if set to 1000 then this event will start running 1 second past the current time.  Basically, it refers to how long the event will wait before it starts.
+* intDur - Duration, or Pixel Duration.  Defines how long it will take for a pixel to complete its animation, from Start Color to End Color.  If set to 1000, and intTm at 1000, in this case 1 second after the event was made, the pixel will fade up from RGB 0,0,0 to RGB 255,255,255 over the Duration of 1 second.  so 2 seconds into the event it will be a brilliant white light.
+* intSp - Speed in which the next LED on the strip begins to be processed.  if set to 50 then the second LED to be processed will wait 50 milliseconds before it starts.  So, with the previous values.  the second LED will start at 1.050 seconds past current time and end at 2.050 seconds.  This delay time will string along for each LED asked to change.
+* AnEvSweep - Currently the only event animation type.  Mainly describing the sweeping on effect defined by intSp.  Others are planned, just not yet needed.
+* AnPiFadeDith - A Dither pixel effect, using the following 4 RGB values.  AnPiFade without the Dith uses only the first 3.  Same goes for Pulse and Pulse 2.  Not getting into those now.
+The 4 RGB values with An PiFade are
+* Start 1, Destination 1, Start 2, Destination 2 - Hold on to your hats.  Start 1 and Start 2 will be what colors the event animation starts at.  Destination 1 and Destination 2 are the colors the animation Ends on.  
+If the event starts at Led 11 and Ends on LED 20, then LED 11 will be Start 1 color and Led 20 will be Start 2 color.  All the pixels in between will be faded from the start color to the end color.  The same goes for Destination 1 and Destination 2.
+* The next two parameters are the Start and End position the Event controls.  
+* Repeat - The next boolean, that is false, defines if this event should start over after completion.  
+* Clear on End - In the example, false, tells the event that after it is complete do not end the event, Instead, continuously maintain whatever final color was reached.  If set to true, the event will forget about the final color.  That final color would stay until something else changed it.
+
+Note: This is how things are in v0.40.  It is not a complete example of a full animation.  It's just small description.  Noone has ever asked about it.  I'm just putting it here in case someone felt like they couldn't.
+
+
 
 ## Videos
 * [Starting My Arduino LED Light Project](https://youtu.be/ZQTVFHUM0x0)

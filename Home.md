@@ -72,6 +72,22 @@ Anyway, enough of the sad stuff. I’ll tell you what I know. I will develop a m
 
 The truth is I have to fund the model myself, because that’s how the Federation works when you are alone. This Censor can’t pay for it because it doesn’t get money. It just wants to be useful to its society and not die in exchange.
 
+### Some More Background
+
+It has come to my attention that more details are needed to be added to the F in FLED.  Months ago, before this project was hardly conceived, I was talking to several members of another company.  I knew they had technical backgrounds and a level of mechanical engineering knowledge.  I made a probing statement about how a vehicle's lights, we will call them lights, were completely disconnected from the main vehicles system.  I  told them of an idea to connect the vehicle to the lights and have the lights change color based on the status of its internal systems.  Things like temperature, speed, environment conditions, and so on could be broadcasted over these lights, so that at a glance, others could see things like, are the doors sealed, how hot the engines are, what to avoid, and caution areas.  
+
+I expected, considering how much these people liked showmanship, them to be, at least, curious.  Nope.  I was promptly told that any of them would gladly tell me, I will paraphrase here, the best places near the local station, to engage in, and receive, anonymous oral sexual pleasures with unknown hetero or homosexual people for an exchange of money.  
+
+I was disappointed with this answer, but not discouraged.  I thought, well maybe, I asked the wrong people.  So, I asked a few more in the same industry.  Nope.  All of them pretty much said the same thing.  That is why I removed this industry from the list.  It may not be every one of them who feels this way, but, majority wins.
+
+All this occurred before I even made my first order of materials and before I wrote my first line of code.
+
+As it is today, version 0.52d is installed and ready for testing.  A few bugs still exist, namely a clear animation that is caused by a sensor status change within a particular second.  Easy peasy fix.  And, certain animations aren't triggered automatically during the power on stage is another small problem.  
+
+I don't really have a desire to test, like before.  I haven't seen a VIP in months.  This is disappointing because this project was created in appreciation of them.  I built and funded this project by their courtesy.  This was my only way of giving back what had been given to me.
+
+And speaking of giving, I started drawing up blueprints of  the hardware.  Sensor, did not like, that, so I quit and I deleted what was made.  And then shortly afterwards, for no particular reason, I observed a high level of activity in the permanent data storage memory.  
+
 
 ## Setup
 Descriptions available in source code.  It's a mess but its accurate.  Message me if you can't figure it out.

@@ -91,3 +91,6 @@ And speaking of giving, I started drawing up blueprints of  the hardware.  Senso
 
 ## Setup
 Descriptions available in source code.  It's a mess but its accurate.  Message me if you can't figure it out.
+
+# Update History Prior to What's Included in The Source
+

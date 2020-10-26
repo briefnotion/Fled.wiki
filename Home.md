@@ -51,12 +51,9 @@ Note: This is how things are in v0.40.  It is not a complete example of a full a
 
 
 
-## Videos
-* [Starting My Arduino LED Light Project](https://youtu.be/ZQTVFHUM0x0)
-* [Midway Through My Arduino LED Light Project](https://youtu.be/VMVkNbT1Zmc)
-* [3/4 Way Through My Arduino LED Light Project](https://youtu.be/uyHPFmF1kd8)
-* [My Arduino LED Light Project](https://youtu.be/77BhkKuMwfI)
-* [I wish I was working on my Arduino project](https://youtu.be/8-Zm_CucWuM)
+## Video Playlist
+I created several videos demonstrating the working code. Here is
+* [My FLED Playlist](https://www.youtube.com/playlist?list=PLaNcnWj05DSWdfasAjF31oveOzSs7lRmX)
 
 
 ## Some background:

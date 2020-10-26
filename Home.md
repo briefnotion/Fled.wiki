@@ -49,6 +49,8 @@ If the event starts at Led 11 and Ends on LED 20, then LED 11 will be Start 1 co
 
 Note: This is how things are in v0.40.  It is not a complete example of a full animation.  It's just small description.  Noone has ever asked about it.  I'm just putting it here in case someone felt like they couldn't.
 
+Anyway, hopefully this [Event and Animation Events Guide](https://github.com/briefnotion/Fled/blob/master/Fled/Event%20Animations%20and%20Pixel%20Animations%20Guide.txt) will be contain more detailed instructions and parameter descriptions. 
+
 
 
 ## Video Playlist
